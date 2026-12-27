@@ -1,0 +1,2 @@
+REVIEW = '''The smoke detector screamed before the appetizers arrived, and honestly it had the best timing in the house. The charcoal chicken arrived wearing its own weather system; the chef bowed, the alarm applauded, and my napkin briefly considered a career change. Service was brave, portions were generous, and the Wi-Fi password was guarded like a family heirloom. Four stars: unforgettable, well seasoned, and only slightly on fire.'''
+print(REVIEW)
